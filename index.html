@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunset Restaurant</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+/* Menu */
+#menu {
+  padding: 40px;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  margin: 15px auto;
+  padding: 20px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #222;
+  color: white;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ff7e5f;
+  color: white;
+  cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Sunset Restaurant</h1>
+  <p>Fresh food. Fast service. Great taste.</p>
+  <a href="#menu" class="btn">View Menu</a>
+</header>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+
+  <div class="card">
+    <h3>Grilled Chicken</h3>
+    <p>Juicy chicken with spices and sauce.</p>
+    <span>$8.99</span>
+  </div>
+
+  <div class="card">
+    <h3>Beef Burger</h3>
+    <p>Classic burger with cheese and fries.</p>
+    <span>$6.50</span>
+  </div>
+
+  <div class="card">
+    <h3>Veggie Salad</h3>
+    <p>Fresh vegetables with olive dressing.</p>
+    <span>$5.00</span>
+  </div>
+</section>
+
+<footer>
+  <p>📍 Addis Ababa | ☎ +251 900 000 000</p>
+  <button onclick="order()">Order Now</button>
+</footer>
+
+<script>
+function order() {
+  alert("Thanks! We will contact you soon 🍽️");
+}
+</script>
+
+</body>
+</html>
